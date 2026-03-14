@@ -1,5 +1,3 @@
-# WebSerial Not Working on Linux (glibc 2.43 / Chromium Bug)
-
 ## Overview
 
 Some Linux users may experience an issue where **keyboard and mouse input does not work when connecting to DezKVM-Go through a Chromium-based browser**, even though the device appears to connect successfully.
