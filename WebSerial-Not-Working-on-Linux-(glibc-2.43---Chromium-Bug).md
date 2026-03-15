@@ -64,3 +64,8 @@ If the connection is working correctly:
 ## Acknowledgements
 
 This issue and workaround were reported by a DezKVM-Go user Jan running Arch Linux. Thanks! 
+
+## Notes
+When the official chromium build environment will move to
+glibc 2.42 or 2.43 they will finally address this, and in the meantime
+arch maintainers may patch the chromium package in arch.
